@@ -1,6 +1,6 @@
 # XlikeMind
 
-A local-first Chrome Manifest V3 extension for turning X (formerly Twitter) likes and bookmarks into a searchable, exportable, offline-readable personal library.
+An offline Chrome Manifest V3 extension for turning X (formerly Twitter) likes and bookmarks into a searchable, exportable, offline-readable personal library.
 
 Current version: **v0.1.0** · License: **Apache-2.0** · Runtime: **Chrome extension** (no desktop client).
 
