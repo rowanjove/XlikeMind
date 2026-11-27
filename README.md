@@ -1,6 +1,6 @@
 # XlikeMind
 
-本地优先的 Chrome Manifest V3 扩展，用于把 X（原 Twitter）上的点赞和收藏整理成可搜索、可导出、可离线阅读的个人文库。
+数据留存本地的 Chrome Manifest V3 扩展，用于把 X（原 Twitter）上的点赞和收藏整理成可搜索、可导出、可离线阅读的个人文库。
 
 当前版本：**v0.1.0** · 许可证：**Apache-2.0** · 运行形态：**Chrome 扩展**（不包含桌面客户端）。
 
