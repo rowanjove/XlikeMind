@@ -103,6 +103,10 @@ npm run build
 
 `npm run build` 会同时执行产物结构和权限检查。发布前可运行 `npm run package:release`，它会校验 ZIP 解压结果、生成 `THIRD_PARTY_NOTICES.txt` 和 SHA-256 校验文件。API 字段、内部消息和 AI 请求格式见 [docs/API.md](docs/API.md)。
 
+## 相关项目
+
+- **[Postcase-X（X帖匣）](https://github.com/rowanjove/Postcase-X)**：如果你只想即时导出单条 X 帖子、同作者线程或长文为 Markdown / ZIP，推荐使用更轻量的 Postcase-X；需要将 X **点赞与书签**批量增量归档为可检索本地文库时使用本工具（XlikeMind）。
+
 ## 项目状态
 
 v0.1.0 聚焦本地 Chrome 扩展闭环：X 页面采集、本地保存、媒体归档、搜索编辑、AI 可选整理和离线导出。X 页面结构、登录状态、媒体可用性和供应商 API 兼容性可能变化；采集结果会保留明确的部分完成或失败状态，不把未观测内容推断成已归档。

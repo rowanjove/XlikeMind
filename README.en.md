@@ -103,6 +103,10 @@ npm run build
 
 `npm run build` also checks the artifact structure and permissions. Before a release, `npm run package:release` validates ZIP extraction and generates `THIRD_PARTY_NOTICES.txt` and a SHA-256 checksum. See [docs/API.md](docs/API.md) for data fields, internal messages, and AI request format.
 
+## Related Projects
+
+- **[Postcase-X](https://github.com/rowanjove/Postcase-X)**: For instant one-off Markdown / ZIP exports of individual X posts, author threads, and long-form articles, use the lightweight Postcase-X extension; use XlikeMind to incrementally archive X **likes and bookmarks** into a searchable local library.
+
 ## Project status
 
 v0.1.0 focuses on the local Chrome extension loop: X capture, local storage, media archiving, search and editing, optional AI organization, and offline export. X page structure, login state, media availability, and provider compatibility may change; capture results keep explicit partial or failed states instead of inferring that unobserved content was archived.
